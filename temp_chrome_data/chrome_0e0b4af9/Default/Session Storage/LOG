@@ -1,0 +1,5 @@
+2025/08/08-11:13:20.424 5954 Creating DB C:\dev\final_vm_macro\temp_chrome_data\chrome_0e0b4af9\Default\Session Storage since it was missing.
+2025/08/08-11:13:20.441 5954 Reusing MANIFEST C:\dev\final_vm_macro\temp_chrome_data\chrome_0e0b4af9\Default\Session Storage/MANIFEST-000001
+2025/08/08-11:13:38.460 2cbc Level-0 table #5: started
+2025/08/08-11:13:38.463 2cbc Level-0 table #5: 16829 bytes OK
+2025/08/08-11:13:38.465 2cbc Delete type=0 #3
